@@ -57,7 +57,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Himanshu-Vinchurkar12&theme=radical&hide_border=true">
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Himanshu-Vinchurkar12&theme=default&hide_border=true">
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Himanshu-Vinchurkar12&theme=radical&hide_border=true">
+
+<div align="center">
+  <br/>
+  <a href="https://github.com/Himanshu-Vinchurkar12">
+    <img
+      src="./profile/streak.svg"
+      alt="Himanshu's GitHub Streak"
+    />
+  </a>
+  <br/>
+</div>
 </picture>
 </a>
 
